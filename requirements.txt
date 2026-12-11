@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+python-dateutil==2.9.0.post0
+azure-identity==1.19.0
+azure-keyvault-secrets==4.9.0
+https://apphubutility.blob.core.windows.net/utility-container/apphub_utility-0.1-py3-none-any.whl
